@@ -9,3 +9,11 @@ This is an example repository for the first course of the Applied Generative AI 
 4. Ivonne Zegarra
 5. Kathi
 6. Luis Loja
+
+# Platillos favoritos 
+1. Lasagna bolognesa
+2. Tallarines verdes
+3. Trio marino
+4. Lomo saltada
+5. Aji de gallina
+6. Arroz con pato
